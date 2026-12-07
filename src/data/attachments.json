@@ -1,0 +1,169 @@
+[
+  {
+    "id": "none_muzzle",
+    "slot": "muzzle",
+    "nameZh": "无枪口",
+    "vertRecoilMult": 1.0,
+    "horizRecoilMult": 1.0,
+    "firstShotMult": 1.0,
+    "recoveryMult": 1.0
+  },
+  {
+    "id": "compensator",
+    "slot": "muzzle",
+    "nameZh": "枪口补偿器",
+    "vertRecoilMult": 0.85,
+    "horizRecoilMult": 0.90,
+    "firstShotMult": 0.96,
+    "recoveryMult": 1.0
+  },
+  {
+    "id": "muzzle_brake",
+    "slot": "muzzle",
+    "nameZh": "枪口制退器",
+    "vertRecoilMult": 0.90,
+    "horizRecoilMult": 0.90,
+    "firstShotMult": 0.92,
+    "recoveryMult": 1.04
+  },
+  {
+    "id": "flash_hider",
+    "slot": "muzzle",
+    "nameZh": "消焰器",
+    "vertRecoilMult": 0.90,
+    "horizRecoilMult": 0.90,
+    "firstShotMult": 1.0,
+    "recoveryMult": 1.0
+  },
+  {
+    "id": "suppressor",
+    "slot": "muzzle",
+    "nameZh": "消音器",
+    "vertRecoilMult": 1.0,
+    "horizRecoilMult": 1.0,
+    "firstShotMult": 1.0,
+    "recoveryMult": 1.0
+  },
+  {
+    "id": "none_grip",
+    "slot": "grip",
+    "nameZh": "无握把",
+    "vertRecoilMult": 1.0,
+    "horizRecoilMult": 1.0,
+    "firstShotMult": 1.0,
+    "recoveryMult": 1.0
+  },
+  {
+    "id": "vertical_grip",
+    "slot": "grip",
+    "nameZh": "垂直握把",
+    "vertRecoilMult": 0.85,
+    "horizRecoilMult": 1.0,
+    "firstShotMult": 0.85,
+    "recoveryMult": 1.0
+  },
+  {
+    "id": "angled_grip",
+    "slot": "grip",
+    "nameZh": "斜向握把",
+    "vertRecoilMult": 0.88,
+    "horizRecoilMult": 0.94,
+    "firstShotMult": 0.96,
+    "recoveryMult": 1.05
+  },
+  {
+    "id": "half_grip",
+    "slot": "grip",
+    "nameZh": "半截式握把",
+    "vertRecoilMult": 0.92,
+    "horizRecoilMult": 0.92,
+    "firstShotMult": 1.05,
+    "recoveryMult": 0.92
+  },
+  {
+    "id": "thumb_grip",
+    "slot": "grip",
+    "nameZh": "拇指握把",
+    "vertRecoilMult": 0.92,
+    "horizRecoilMult": 1.0,
+    "firstShotMult": 1.0,
+    "recoveryMult": 1.10
+  },
+  {
+    "id": "light_grip",
+    "slot": "grip",
+    "nameZh": "轻型握把",
+    "vertRecoilMult": 1.0,
+    "horizRecoilMult": 1.0,
+    "firstShotMult": 0.80,
+    "recoveryMult": 1.15
+  },
+  {
+    "id": "none_mag",
+    "slot": "mag",
+    "nameZh": "默认弹匣",
+    "vertRecoilMult": 1.0,
+    "horizRecoilMult": 1.0,
+    "isExtendedMag": false
+  },
+  {
+    "id": "quickdraw_mag",
+    "slot": "mag",
+    "nameZh": "快速弹匣",
+    "vertRecoilMult": 1.0,
+    "horizRecoilMult": 1.0,
+    "isExtendedMag": false
+  },
+  {
+    "id": "extended_mag",
+    "slot": "mag",
+    "nameZh": "扩容弹匣",
+    "vertRecoilMult": 1.0,
+    "horizRecoilMult": 1.0,
+    "isExtendedMag": true
+  },
+  {
+    "id": "ext_quickdraw_mag",
+    "slot": "mag",
+    "nameZh": "快速扩容弹匣",
+    "vertRecoilMult": 1.0,
+    "horizRecoilMult": 1.0,
+    "isExtendedMag": true
+  },
+  {
+    "id": "none_stock",
+    "slot": "stock",
+    "nameZh": "无枪托",
+    "vertRecoilMult": 1.0,
+    "horizRecoilMult": 1.0,
+    "firstShotMult": 1.0,
+    "recoveryMult": 1.0
+  },
+  {
+    "id": "tactical_stock",
+    "slot": "stock",
+    "nameZh": "战术枪托",
+    "vertRecoilMult": 0.95,
+    "horizRecoilMult": 0.95,
+    "firstShotMult": 1.0,
+    "recoveryMult": 1.10
+  },
+  {
+    "id": "heavy_stock",
+    "slot": "stock",
+    "nameZh": "重型枪托",
+    "vertRecoilMult": 0.90,
+    "horizRecoilMult": 0.90,
+    "firstShotMult": 1.0,
+    "recoveryMult": 1.05
+  },
+  {
+    "id": "cheek_pad",
+    "slot": "stock",
+    "nameZh": "托腮板",
+    "vertRecoilMult": 0.90,
+    "horizRecoilMult": 1.0,
+    "firstShotMult": 0.85,
+    "recoveryMult": 1.10
+  }
+]

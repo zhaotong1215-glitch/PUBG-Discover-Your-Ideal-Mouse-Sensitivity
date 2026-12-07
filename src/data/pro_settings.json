@@ -1,0 +1,30 @@
+{
+  "referenceDpi": 800,
+  "description": "PUBG PC pro-player sensitivity prior distribution (slider values at 800 DPI equivalent)",
+  "scopes": {
+    "general": { "mean": 45, "std": 6 },
+    "targeting": { "mean": 45, "std": 6 },
+    "scoping": { "mean": 42, "std": 6 },
+    "scope2x": { "mean": 40, "std": 6 },
+    "scope3x": { "mean": 38, "std": 6 },
+    "scope4x": { "mean": 37, "std": 6 },
+    "scope6x": { "mean": 35, "std": 6 },
+    "scope8x": { "mean": 35, "std": 6 },
+    "scope15x": { "mean": 35, "std": 6 }
+  },
+  "verticalMultiplier": {
+    "mean": 1.05,
+    "std": 0.1
+  },
+  "scopeOffsetsFromGeneral": {
+    "general": 0,
+    "targeting": 0,
+    "scoping": -3,
+    "scope2x": -5,
+    "scope3x": -7,
+    "scope4x": -8,
+    "scope6x": -10,
+    "scope8x": -10,
+    "scope15x": -10
+  }
+}

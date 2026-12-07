@@ -1,0 +1,83 @@
+[
+  {
+    "id": "general",
+    "iniKey": "Normal",
+    "nameZh": "常规（未开镜 / 自由视角）",
+    "shortNameZh": "常规",
+    "magnification": 1.0,
+    "fixedHfovDeg": null,
+    "reticle": "hipfire"
+  },
+  {
+    "id": "targeting",
+    "iniKey": "Targeting",
+    "nameZh": "瞄准（肩射）",
+    "shortNameZh": "瞄准",
+    "magnification": 1.15,
+    "fixedHfovDeg": null,
+    "reticle": "hipfire"
+  },
+  {
+    "id": "scoping",
+    "iniKey": "Scoping",
+    "nameZh": "开镜（红点 / 全息 / 机瞄）",
+    "shortNameZh": "红点/开镜",
+    "magnification": 1.25,
+    "fixedHfovDeg": 70,
+    "reticle": "reddot"
+  },
+  {
+    "id": "scope2x",
+    "iniKey": "Scope2X",
+    "nameZh": "2 倍镜",
+    "shortNameZh": "2 倍镜",
+    "magnification": 1.8,
+    "fixedHfovDeg": 44.44,
+    "reticle": "2x"
+  },
+  {
+    "id": "scope3x",
+    "iniKey": "Scope3X",
+    "nameZh": "3 倍镜",
+    "shortNameZh": "3 倍镜",
+    "magnification": 2.67,
+    "fixedHfovDeg": 30.0,
+    "reticle": "3x"
+  },
+  {
+    "id": "scope4x",
+    "iniKey": "Scope4X",
+    "nameZh": "4 倍镜",
+    "shortNameZh": "4 倍镜",
+    "magnification": 4.21,
+    "fixedHfovDeg": 19.0,
+    "reticle": "4x"
+  },
+  {
+    "id": "scope6x",
+    "iniKey": "Scope6X",
+    "nameZh": "6 倍镜",
+    "shortNameZh": "6 倍镜",
+    "magnification": 6.0,
+    "fixedHfovDeg": 13.33,
+    "reticle": "6x"
+  },
+  {
+    "id": "scope8x",
+    "iniKey": "Scope8X",
+    "nameZh": "8 倍镜",
+    "shortNameZh": "8 倍镜",
+    "magnification": 7.25,
+    "fixedHfovDeg": 11.03,
+    "reticle": "8x"
+  },
+  {
+    "id": "scope15x",
+    "iniKey": "Scope15X",
+    "nameZh": "15 倍镜",
+    "shortNameZh": "15 倍镜",
+    "magnification": 12.0,
+    "fixedHfovDeg": 6.67,
+    "reticle": "8x"
+  }
+]
